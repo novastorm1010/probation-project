@@ -43,6 +43,9 @@ public class Reservation {
     @Column(name = "license_plate", nullable = false, length = 20)
     private String licensePlate;
 
+    @Column(name = "request_id", nullable = false, length = 100)
+    private String requestId;
+
     public ReservationDTO toDomain(){
         return ReservationDTO.builder()
                 .id(id)
@@ -54,4 +57,5 @@ public class Reservation {
                 .createdAt(createdAt)
                 .build();
     }
+
 }

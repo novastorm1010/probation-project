@@ -2,14 +2,12 @@ package com.vncdc.probation.service;
 
 import com.vncdc.probation.common.JwtTokenProvider;
 import com.vncdc.probation.common.MessageUtils;
-import com.vncdc.probation.dto.UserDTO;
 import com.vncdc.probation.dto.WalletDTO;
 import com.vncdc.probation.dto.request.RegisterRequest;
 import com.vncdc.probation.dto.response.LoginResponse;
 import com.vncdc.probation.dto.response.RegisterResponse;
 import com.vncdc.probation.error.BussinessException;
 import com.vncdc.probation.error.ResourceAlreadyExistsException;
-import com.vncdc.probation.mapper.UserMapper;
 import com.vncdc.probation.model.User;
 import com.vncdc.probation.model.Wallet;
 import com.vncdc.probation.repository.UserRepository;
@@ -22,7 +20,6 @@ import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.util.Optional;
 
 @Service
 @RequiredArgsConstructor

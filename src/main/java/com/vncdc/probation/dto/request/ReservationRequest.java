@@ -1,6 +1,7 @@
 package com.vncdc.probation.dto.request;
 
 import lombok.Data;
+import lombok.Setter;
 
 @Data
 public class ReservationRequest {

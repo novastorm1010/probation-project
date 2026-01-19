@@ -23,6 +23,9 @@ WORKDIR /app
 # Copy the JAR file from build stage
 COPY --from=build /app/target/*.jar app.jar
 
+COPY gcp-key.json /app/gcp-key.json
+
+
 # Expose port 8080 (default Spring Boot port)
 EXPOSE 8080
 
